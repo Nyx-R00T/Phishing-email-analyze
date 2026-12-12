@@ -1,0 +1,23 @@
+# Secrets
+.env
+*.key
+*.pem
+id_rsa*
+*.token
+credentials*
+
+# Logs, captures, history
+*.log
+*.pcap
+*.pcapng
+.bash_history
+
+# Raw/unsanitized material
+raw/
+originals/
+*_original.*
+
+# OS/editor junk
+.DS_Store
+*.swp
+*~
